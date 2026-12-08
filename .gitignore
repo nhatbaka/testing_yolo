@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets & raw images (store on Google Drive / Roboflow, not Git)
+data/raw/
+data/processed/
+data/exports/
+*.zip
+*.tar.gz
+
+# Model weights & training runs (store on Google Drive)
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+*_openvino_model/
+
+# Logs & local artifacts
+logs/
+*.csv
+.DS_Store
+Thumbs.db

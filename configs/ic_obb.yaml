@@ -1,0 +1,15 @@
+# YOLO26-OBB Dataset Configuration - IC Multi-Package Inspection (NCKH 2027)
+# Label format per line: class x1 y1 x2 y2 x3 y3 x4 y4 (normalized 0..1)
+# On Google Colab, unzip dataset to /content/dataset for fast local SSD I/O.
+
+path: /content/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: DIP
+  1: SOIC
+  2: TSSOP
+  3: marking_region
+  4: pin1_dot

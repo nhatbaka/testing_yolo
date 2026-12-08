@@ -1,0 +1,15 @@
+# Core YOLO26-OBB (8.4.228+ ensures polygon IoU evaluation consistency)
+ultralytics>=8.4.228,<8.5.0
+
+# Computer Vision & Image Processing
+opencv-python>=4.9.0
+numpy>=1.26.0
+PyYAML>=6.0.1
+
+# Fast local CPU/GPU inference (exported from Google Colab)
+onnxruntime>=1.19.0
+
+# Package Marking matching & ESP32 communication (Wokwi MQTT + Real USB Serial)
+rapidfuzz>=3.9.0
+paho-mqtt>=2.1.0
+pyserial>=3.5

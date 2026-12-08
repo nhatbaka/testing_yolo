@@ -1,5 +1,5 @@
-# Core YOLO26-OBB (8.4.228+ ensures polygon IoU evaluation consistency)
-ultralytics>=8.4.228,<8.5.0
+# Core YOLO26-OBB (pinned to match GitHub tag v8.4.230 used on Google Colab)
+ultralytics==8.4.230
 
 # Computer Vision & Image Processing
 opencv-python>=4.9.0

@@ -33,6 +33,7 @@ testing_yolo/
 3. Nén bộ dữ liệu YOLO-OBB (gồm `images/{train,val,test}`, `labels/{train,val,test}` và `data.yaml`) thành `ic_obb_dataset.zip` rồi tải lên thư mục Google Drive: `MyDrive/IC_Inspection/datasets/`.
 4. Chạy tuần tự từng cell trong notebook để:
    - Mount Google Drive và kéo code mới nhất từ repo này.
+   - Clone trực tiếp mã nguồn YOLO26 từ `https://github.com/ultralytics/ultralytics` ở tag cố định **`v8.4.230`** và cài editable (`pip install -e /content/ultralytics`).
    - Kiểm tra nhanh môi trường với `yolo26n-obb.pt`.
    - Giải nén dataset vào `/content/dataset` (SSD local của Colab để train nhanh).
    - Huấn luyện YOLO26-OBB (`degrees=180.0`, tắt `fliplr`/`flipud`, lưu checkpoint mỗi 10 epoch ra Drive).
